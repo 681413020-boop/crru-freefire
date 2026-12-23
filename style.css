@@ -94,3 +94,12 @@ nav a.cta:active {
 .avatar { position: relative; width: 120px; height: 120px; border-radius: 50%; overflow: hidden; background: #ff8a2a; color: #111418; font-family: Kanit, sans-serif; font-weight: 700; font-size: 48px; display: grid; place-items: center; margin-bottom: 10px; }
 .avatar span { color: #111418; }
 .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.certificate {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 196, 0, .15);
+  border: 1px solid #ffc400;
+  font-weight: 600;
+}
