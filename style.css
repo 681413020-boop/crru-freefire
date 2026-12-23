@@ -55,3 +55,42 @@ footer { border-top: 1px solid #2a3139; color: #c5ccd4; }
 [hidden] { display: none !important; }
 .trap { position: absolute; left: -9999px; }
 .button:disabled { opacity: .6; cursor: wait; }
+nav a.cta:focus,
+nav a.cta:focus-visible,
+nav a.cta:active {
+  border-color: #ff8a2a;
+  outline: 3px solid #ff8a2a;
+  outline-offset: 2px;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo { height: 44px; width: auto; }
+.logo-hero { max-width: 220px; width: 100%; height: auto; margin-bottom: 16px; }
+.urgent {
+  background: linear-gradient(90deg, #ff6a00, #ffc400);
+  color: #ffffff;
+  text-align: center;
+  font-family: Kanit, sans-serif;
+  font-weight: 800;
+  font-size: clamp(20px, 3.4vw, 30px);
+  padding: 14px 16px;
+  box-shadow: 0 0 24px rgba(255, 138, 42, .55);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .urgent { animation: pulse 1.4s ease-in-out infinite; }
+}
+@keyframes pulse { 50% { opacity: .8; } }
+.crew { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px; }
+.member { border: 1px solid #39424c; background: #1a1f25; padding: 24px 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.member span { color: #c5ccd4; }
+.member.featured { border-color: #ff8a2a; }
+.avatar { width: 88px; height: 88px; border-radius: 50%; background: #ff8a2a; color: #111418; font-family: Kanit, sans-serif; font-weight: 700; font-size: 40px; display: grid; place-items: center; margin-bottom: 8px; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+/* ---------- หน้าคณะผู้จัดทำ ---------- */
+.crew { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 36px; }
+.member { border: 1px solid #39424c; background: #1a1f25; padding: 24px 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.member.featured { border-color: #ff8a2a; }
+.member .role { color: #c5ccd4; font-size: 15px; }
+.member.featured .role:first-of-type { color: #ff8a2a; font-weight: 600; }
+.avatar { position: relative; width: 120px; height: 120px; border-radius: 50%; overflow: hidden; background: #ff8a2a; color: #111418; font-family: Kanit, sans-serif; font-weight: 700; font-size: 48px; display: grid; place-items: center; margin-bottom: 10px; }
+.avatar span { color: #111418; }
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

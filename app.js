@@ -95,11 +95,9 @@
     $('testbar').hidden = !info.test;
     if (page === 'home') {
       $('status').textContent = LABELS[info.status];
-      $('count').textContent = 'สมัครแล้ว ' + info.count + ' จาก ' + info.max + ' ทีม (รับตามลำดับการสมัคร)';
+      $('count').textContent = 'สมัครแล้ว ' + info.teams.length + ' ทีม จาก ' + info.max + ' ทีม (รับตามลำดับการสมัคร)';
     } else if (page === 'teams') {
-      $('summary').textContent = info.teams.length
-        ? 'ผ่านการตรวจสอบ ' + info.teams.length + ' ทีม จากที่สมัคร ' + info.count + ' ทีม (รับ ' + info.max + ' ทีม)'
-        : 'ยังไม่มีทีมที่ผ่านการตรวจสอบ (สมัครแล้ว ' + info.count + ' ทีม)';
+      $('summary').textContent = 'สมัครแล้ว ' + info.teams.length + ' ทีม จาก ' + info.max + ' ทีม';
       showTeams(info.teams);
     } else if (info.status === 'open') {
       setupForm();
