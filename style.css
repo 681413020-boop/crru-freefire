@@ -103,3 +103,5 @@ nav a.cta:active {
   border: 1px solid #ffc400;
   font-weight: 600;
 }
+.poster-page { text-align: center; }
+.poster { width: 100%; max-width: 560px; height: auto; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); margin: 12px 0 20px; }
